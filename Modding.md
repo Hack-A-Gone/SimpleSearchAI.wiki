@@ -20,7 +20,7 @@ Before you begin, make sure you have the necessary tools and environment set up:
 
 1. **Python**: Ensure you have Python installed on your system.
 2. **PoeAI Token**: Replace `YOUR_POE_TOKEN` in the code with your actual Poe API token.
-3. **Required Libraries**: Install the required libraries using `pip install poe bs4 pyttsx3`.
+3. **Required Libraries**: Install the required libraries using `pip install poe-api bs4 pyttsx3`.
 
 ## Modifying Responses
 
