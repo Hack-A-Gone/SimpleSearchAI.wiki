@@ -58,7 +58,4 @@ Remember to test your modifications thoroughly to ensure the AI responds correct
 
 This guide provides a basic overview of how to modify and extend the capabilities of the SimpleSearchAI project. Experiment with different changes and additions to create a more personalized and powerful AI chatbot.
 
-For questions, feedback, or assistance, feel free to [contact us](mailto:mmkkaaii@outlook.com).
-
-
 This version of the guide emphasizes how commands lead to specific behaviors performed by the AI chatbot, and it provides examples of how users can instruct the AI to carry out various tasks.
