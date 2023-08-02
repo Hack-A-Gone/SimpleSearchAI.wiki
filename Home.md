@@ -14,7 +14,7 @@ We appreciate your interest in **SimpleSearchAI**! Your feedback, suggestions, a
 
 ## Getting Started
 
-To learn more about how you can modify and add commands to **SimpleSearchAI**, check out the [Modifying and Adding Commands Guide](Modifying-and-Adding-Commands.md).
+To learn more about how you can modify and add commands to **SimpleSearchAI**, check out the [Modifying and Adding Commands Guide](https://github.com/Hack-A-Gone/SimpleSearchAI/wiki/Modding).
 
 ---
 
