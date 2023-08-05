@@ -46,12 +46,10 @@ You can extend the functionality of the AI by adding new commands:
 
 To add a new search command:
 
-1. Add a new `if` condition to handle the user input, such as:
+1. Add a new `if` condition to handle the AI response, such as:
    ```python
-   if user_input.lower().startswith("<search: "):
-       search_term = user_input[9:-1]
-       search_results = search_duckduckgo(search_term)
-       # Process and respond to search results
+   if ai_response.lower().startswith("<example: ") and ai_response.lower().endswith(">"):
+       print('your function') # can implement anything you want
 Implement the search_duckduckgo(...) function to retrieve search results.
 Process the search results and craft a response to provide to the user.
 Remember to test your modifications thoroughly to ensure the AI responds correctly to new commands and modified responses.
